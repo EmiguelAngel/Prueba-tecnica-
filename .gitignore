@@ -1,0 +1,33 @@
+# Backend (Maven / Spring Boot)
+backend/target/
+backend/.idea/
+
+# Frontend (Angular / Node)
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Compilados
+*.class
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Notas personales (no subir)
+AVANCE_PROYECTO.txt
+
+# Secretos
+.env
+*.env.local
+
+# Herramientas locales de Cursor (no parte del proyecto)
+.github/modernize/
